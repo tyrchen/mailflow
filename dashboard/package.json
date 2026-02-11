@@ -13,7 +13,7 @@
     "@refinedev/core": "^5.0.5",
     "@refinedev/react-router": "^2.0.0",
     "antd": "^5.21.6",
-    "axios": "^1.7.9",
+    "axios": "^1.13.5",
     "dayjs": "^1.11.13",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
